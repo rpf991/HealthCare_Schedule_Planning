@@ -1,0 +1,49 @@
+[project]
+name = "healthcare-schedule-planning"
+version = "0.1.0"
+description = "Projeto de aprendizado por reforço para planejamento de escalas de profissionais de saúde"
+readme = "README.md"
+
+authors = [
+    { name = "Rodrigo Franco"}
+]
+
+requires-python = ">=3.12"
+dependencies = []
+keywords = ["reinforcement-learning", "healthcare", "staff-scheduling"]
+classifiers = [
+    "Development Status :: 2 - Pre-Alpha",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Repository = "https://github.com/rpf991/HealthCare_Schedule_Planning"
+
+
+[project.scripts]
+healthcare-schedule-planning = "healthcare_schedule_planning:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]
+notebooks = [
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.6.7",
+    "matplotlib>=3.11.2",
+    "seaborn>=0.13.2",
+]
+rl = [
+    "gymnasium>=1.4.0",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "stable-baselines3>=2.9.2",
+    "torch>=2.15.0",
+]
