@@ -46,4 +46,6 @@ rl = [
     "pandas>=3.1.2",
     "stable-baselines3>=2.9.2",
     "torch>=2.15.0",
+    "seaborn>=0.13.2",
+    "matplotlib>=3.11.2"
 ]

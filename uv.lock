@@ -762,8 +762,10 @@ notebooks = [
 ]
 rl = [
     { name = "gymnasium" },
+    { name = "matplotlib" },
     { name = "numpy" },
     { name = "pandas" },
+    { name = "seaborn" },
     { name = "stable-baselines3" },
     { name = "torch" },
 ]
@@ -783,8 +785,10 @@ notebooks = [
 ]
 rl = [
     { name = "gymnasium", specifier = ">=1.4.0" },
+    { name = "matplotlib", specifier = ">=3.11.2" },
     { name = "numpy", specifier = ">=2.5.5" },
     { name = "pandas", specifier = ">=3.1.2" },
+    { name = "seaborn", specifier = ">=0.13.2" },
     { name = "stable-baselines3", specifier = ">=2.9.2" },
     { name = "torch", specifier = ">=2.15.0" },
 ]
