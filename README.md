@@ -17,7 +17,9 @@ atendendo à demanda de pacientes e respeitando restrições legais e de bem-est
 .
 ├── pyproject.toml  # Metadados, dependências e grupos do uv
 ├── src/
-│   ├── data/                      # Bases CSV do projeto
+│   ├── data/                      
+│   │   ├─── raw                   # Bases CSV do projeto
+│   │   └─── processed             # Bases CSV processadas 
 │   ├── notebooks/01_EDA.ipynb     # Notebook inicial de exploração
 │   └── healthcare_schedule_planning/
 │       └── __init__.py            # Ponto de entrada inicial
