@@ -20,9 +20,12 @@ atendendo à demanda de pacientes e respeitando restrições legais e de bem-est
 │   ├── data/                      
 │   │   ├─── raw                   # Bases CSV do projeto
 │   │   └─── processed             # Bases CSV processadas 
-│   ├── notebooks/01_EDA.ipynb     # Notebook inicial de exploração
+│   ├── notebooks/
+│   │    ├─── gymnasium_rooms/health_gym_room.py  # Notebook que cria o ambiente principal de treinamento do modelo
+│   │    ├─── 01_EDA.ipynb                        # Notebook inicial de exploração de dados
+│   │    └─── 02_agent_training.ipynb             # Notebook de treinamento do agente  
 │   └── healthcare_schedule_planning/
-│       └── __init__.py            # Ponto de entrada inicial
+│       └── __init__.py                # Ponto de entrada inicial
 └── README.md
 ```
 
@@ -37,7 +40,7 @@ O `uv` pode baixar a versão correta do Python e criar o ambiente virtual
 
 ## Bases de dados
 
-Os arquivos CSV disponíveis em `src/data` são:
+Os arquivos CSV disponíveis em `src/data/raw` são:
 
 - `staff_scheduling_dataset.csv`
 - `cleveland_shifts.csv`
